@@ -2,6 +2,13 @@
     "agency_news": {
         "Kementerian Pertanian": [
             {
+                "title": "Lebak Banten Gerak Cepat Tanam Tebu Perdana, Percepat Swasembada Nasional - pertanian.go.id",
+                "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeFozSElBdGVmYklQSXBwY0hsbjdRQzRVRTRZN3N5dVRCSXB3MGtnNDg0ZkdXLUE3TmZDVlpLdWhVaktmbXY5ZUk4c2NLdWZWYmJscldZMnZRSXJ6NkpFb3hpTEtqeUIyNE01T284MHpaY0V6bmQtN0h4U0hpY2RVUGRIbTJQdW1XUTdrZ1BhSzhjWDlIMlBfc2RKaFU0UEt3amtaWjVHdTkxTlU?oc=5",
+                "link_resolved": "https://ditjenbun.pertanian.go.id/lebak-banten-gerak-cepat-tanam-tebu-perdana-percepat-swasembada-nasional/",
+                "published": "Mon, 21 Dec 2026 02:12:00 GMT",
+                "fetched_at": "2026-12-21T08:11:02.628598"
+            },
+            {
                 "title": "Wamentan Alim Dorong BRIN Kembangkan Teknologi AI untuk Dukung Peternak Kambing dan Domba - pertanian.go.id",
                 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0h0Um9tNVNDSzF2ZDh2djJ2MmRHeHNSa0EtRjl1ZTloNGppUlZMejlkVmR3VmFkNlotR1lhWlRBeWtuaWhacm1YRmlOV3daaFRQYjVKUGVqbE81YWt5aTFwVVF5UTNnNlhuVTgwUTU3c2t3ZXRVWXRfRTZZQkpkWTY4Tmh3OUtRZXN6X3YwNmpHd0ttak9nWDNNd2xmenJHYkxyM0Y3SGloWFVXbGIxVUZaYXZubHQxR3JjeTNrcjdjUXc0WVJMMHRR?oc=5",
                 "link_resolved": "https://ditjenpkh.pertanian.go.id/berita/wamentan-alim-dorong-brin-kembangkan-teknologi-ai-untuk-dukung-peternak-kambing-dan-domba",
@@ -133,13 +140,6 @@
                 "link_resolved": "https://ditjenpkh.pertanian.go.id/berita/kementan-pantau-pasokan-daging-sapi-ayam-dan-telur-di-garut-jelang-nataru",
                 "published": "Fri, 18 Dec 2026 07:05:58 GMT",
                 "fetched_at": "2026-12-18T07:34:49.119513"
-            },
-            {
-                "title": "Gali Potensi Pertanian dan Kopi Arabika, Wabup Puncak Temui Menteri Pertanian di Jakarta - Pemerintah Kabupaten Puncak",
-                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0taHpmTmN5R2dZbDQyczc4YWhjN0NfeXc0TlBQZF9MaHBacENpSFNzVURTbHgyQkg1N0xWLVFsNGk3TF9JVkdycE1xU1F6NDFuY2ZvdE03aEVVNmNtU2JXaktPZ2lsRHM?oc=5",
-                "link_resolved": "https://puncakkab.go.id/index.php/publikasi/berita/709/-",
-                "published": "Fri, 18 Dec 2026 06:03:02 GMT",
-                "fetched_at": "2026-12-19T22:40:17.018636"
             }
         ],
         "Kementerian Kehutanan": [
@@ -428,6 +428,20 @@
         ],
         "Badan Karantina Indonesia": [
             {
+                "title": "Masuk Lewat Pelabuhan Tak Resmi, 153 Kg Daging hingga Buah Dimusnahkan Karantina Sumut - Badan Karantina Indonesia",
+                "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONFl2Qks5VjJYM2RPendEaWhma1BwZlJmY21WZm9HUEFOdkVNTlh3aVd4M3k4M1dGdzBHcXpMd3E3RWNGX3hhaDdteGk5VE5XT3g5eEZvM2ZUc1RWbTJPUWtGMkMyMmpnWmhFTTd2TC1ab0hpdHRrUUJlZmZ5LUZiWVpQSll6NzE1RE10MUFZM2FGV2Jva3B1Y09ucjFPT3cwVThNZHhWbEVSWkw3M285UXFWb0d0M1BCQ19vTTE3SUpab1E?oc=5",
+                "link_resolved": "https://karantinaindonesia.go.id/berita/masuk-lewat-pelabuhan-tak-resmi-153-kg-daging-hingga-buah-dimusnahkan-karantina-sumut",
+                "published": "Mon, 21 Dec 2026 02:22:27 GMT",
+                "fetched_at": "2026-12-21T08:11:04.256293"
+            },
+            {
+                "title": "Tembus 68 Negara, Ekspor Sulsel Melaju lewat 163.062 Sertifikasi Karantina Sepanjang 2026 - Badan Karantina Indonesia",
+                "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVFFuclZZLWRhMmlLempsemU0Xzd3Vk1BdlBIeEUtY2NSeGltTXEwV3Y3ZDd6ckVheEgybzNua2QwckkyN1c4bnk3SHZWWExFOU9iZFJIcllRMl9KLWEyUzhNTExQNVRSRlNSZ1BTOEhBM2pZUVpzTmRVTzVPSzladk9SSzJGS3FveHBpRWQxdFNOalpkZ1dMTXVKRWttSXRMNUxzMlR6UjlkM0pGVzVJdmdJM2dyODFIMXQ4WV9kU1ZQQU9ITWc?oc=5",
+                "link_resolved": "https://karantinaindonesia.go.id/berita/tembus-68-negara-ekspor-sulsel-melaju-lewat-163062-sertifikasi-karantina-sepanjang-2026",
+                "published": "Mon, 21 Dec 2026 02:22:22 GMT",
+                "fetched_at": "2026-12-21T08:11:04.256276"
+            },
+            {
                 "title": "Barantin Siagakan Layanan Karantina 24 Jam di Padangbai - Howl.link",
                 "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0ybnJoeFAxSlliOUxaajRfNGpoa0VlTjV1TWZsbE5QUFdKclhDMEJZQ2o3MlVtSF9YOHpR?oc=5",
                 "link_resolved": "https://t.co/QBQj0AFEB3",
@@ -552,29 +566,36 @@
                 "link_resolved": "https://karantinaindonesia.go.id/berita/perkuat-layanan-ekspor-impor-balai-karantina-jawa-timur-resmikan-kantor-layanan-di-pelabuhan-tanjung-pakis",
                 "published": "Thu, 17 Dec 2026 08:22:01 GMT",
                 "fetched_at": "2026-12-17T11:22:03.625908"
-            },
-            {
-                "title": "Pelabuhan Tanjung Pakis Lamongan layani pemeriksaan karantina ekspor-impor - Antara News jatim",
-                "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWN3bjdMQ2NSRXJLaDVMOUZSVV9FNndTb1N4Y1FxSDVpbExxQ2ktQlpIOUgxVzg3MmRpV0RTZXR2eklIUjBtdWNNS3JMMW9FZlY3RktkQ1dvWTZZUnp1TEd4NFV2Ymt0YnhJUnZNY1F1S0JQOUotNWk4dWMzN1JnOGkzUjBPNVlFYUc4U1l5eXlGR05yb3JSdXUta1VnRk5lQkNXbVAzT09pcWJ2a1JrQzA3Y3kwLWxmSFHSAb8BQVVfeXFMUHV2aHVISGt4VHZIaXYtd21mbUF2Tm42RnpObmdrbzBUR0tiaVY5MTloQzAyMDBnZDBuTDZMd1NkVGpqYlluVVNDZU1zNlJvWURmMlYtdXdsTVZoNkdiTkc5NVdmZEN2cjUzR0RRRWVrZWlxRTJfVGNxNV9XeFJPR2EyVnF4SF9ESDdRSWJMREFvYWw1cHNiTmhidllka3g3bW5VVl95MmVoM3lvX0pDRTlyM1lnVmdRbkFpZlQ5Mm8?oc=5",
-                "link_resolved": "https://jatim.antaranews.com/berita/1131602/pelabuhan-tanjung-pakis-lamongan-layani-pemeriksaan-karantina-ekspor-impor",
-                "published": "Wed, 16 Dec 2026 11:55:12 GMT",
-                "fetched_at": "2026-12-16T17:41:56.135505"
-            },
-            {
-                "title": "Dukung Pendidikan dan Riset, Badan Karantina Indonesia Hibahkan Alat USG ke FKH UB - Badan Karantina Indonesia",
-                "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUWdRZ1BWclFxTmdBRmYySHFNdnJwclF2c0Rxdmw4NklyaC1ramtHdVpFbVZaQnR5bkVXMXJRY1Ffcy1zWjNDdWdUY2RjLVZMRUdmUHAxQ2hmc2V4bm95NHR1MXJWUjRVcmJWd1hDNUFiX3JoSDgtTS1IY0dta1BtR2ZTekRxVk54X29YQ0RZcTFjNkVyRUp5aXlXSnd1X0N4TW1zMHdmX2lscEJ6NWdSUlRnTFRRQ2I1eGUyZDdKUGNCMFNMaURlWDNGcGI?oc=5",
-                "link_resolved": "https://karantinaindonesia.go.id/jawa-timur/berita/dukung-pendidikan-dan-riset-badan-karantina-indonesia-hibahkan-alat-usg-ke-fkh-ub",
-                "published": "Wed, 16 Dec 2026 10:12:07 GMT",
-                "fetched_at": "2026-12-16T23:39:43.833949"
             }
         ],
         "Badan Pangan Nasional": [
+            {
+                "title": "Menebak Mentan dan Kepala Bapanas Baru, PKS: Pasang 4 Syarat Ini - Fraksi PKS",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamVtcXd4QkZZUUVtcDJidXhMeUxEZXVfODFKVFNqdkZWVmR3ZjFJc0JxZWkwZXNPQTNMamJ3bGZ4cWQ0ZEowdWVydVlOZm9NVVhScFZuYU9lOWJ6dUlNalRYRFJXUmV4M3JXSHV0SE1hZHMyUkJtUGpBbjhwYjJpRTZvaTN5RUg4c3B2ZkswUFlIekFnZTQxWWdFcG0?oc=5",
+                "link_resolved": "https://fraksi.pks.id/2026/12/21/menebak-mentan-dan-kepala-bapanas-baru-pks-pasang-4-syarat-ini/",
+                "published": "Mon, 21 Dec 2026 07:23:52 GMT",
+                "fetched_at": "2026-12-21T08:11:04.847590"
+            },
+            {
+                "title": "Pemkab Jayawijaya catat 32.558 keluarga terima bantuan pangan pemerintah - ANTARA News Papua",
+                "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1U3azlWbnNsT1VjVXd2N1FxRXQ5TUF6LWRIUVBaTTd6aWhEV01sNGQzLUxkZTdvdUVhV3dKNlloYVFtWGR3S3lLMjhyOVVnWUViUEhrX0FjUEJCLW1ocWNvTmRGV0o2YjVXZ1VOci1DUnA2SE8yT0FNaXlfOFNPV2ZJNk9KN1hWeUxoQUowTk0xU0RQMmZKN1RWVGxSckpwcWhtbUpBTHFvWm5ZQWZXMmpYbDE?oc=5",
+                "link_resolved": "https://papua.antaranews.com/berita/773096/pemkab-jayawijaya-catat-32558-keluarga-terima-bantuan-pangan-pemerintah",
+                "published": "Mon, 21 Dec 2026 05:24:52 GMT",
+                "fetched_at": "2026-12-21T08:11:04.847593"
+            },
             {
                 "title": "Bapanas Pastikan Stok Beras Nasional 13,85 Juta Ton Cukup Untuk Lebih Dari 5 Bulan - Nahdlatul Wathan Online",
                 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qWU1VZGUxZ2pwdDdWejBLMUZSN3VzVGJVVXVkeWJQQ1R4c0lkcnlhUTMyeXlreUN3YVVEUWlPanlpdGRSVjBiREJUQUFIaDlGNEhldS1qMW0zY1VXeXphQ2tGNHdGQkpuZWtDYXdQNjBfTHhHZGZxdVFXTU43QQ?oc=5",
                 "link_resolved": "https://nwonline.or.id/stok-beras-nasional-1385-juta-ton-aman-lima-bulan/",
                 "published": "Mon, 21 Dec 2026 01:21:14 GMT",
                 "fetched_at": "2026-12-21T01:44:28.065737"
+            },
+            {
+                "title": "Bapanas dan Bulog Pastikan Ketersediaan dan Stabilitas Harga Pangan Jelang Nataru di NTB - Radar Lombok",
+                "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRllPWUd0Mk9zYnd6RS1VRmp1WVRCMlRIMFFnSjg0djh6S1BOYVZCUWo3UGlwb0k3bEE2dEU0b3pJTTg2aS10dTlTaFUzREJqblZwZGc1eEtROXVtRVo1cmdfbUlmT1B6bEpqa1BRb1M5Z2g3dmNENlFQbHhhNll2TW9qQmhyUlZsRTVfYlp1dWxhUlFjTlRESWJGVlJfNW01U1lCQ3lRZF9lZjA2cUpaZGdVeFBlNExuSDhZ?oc=5",
+                "link_resolved": "https://radarlombok.co.id/bapanas-dan-bulog-pastikan-ketersediaan-dan-stabilitas-harga-pangan-jelang-nataru-di-ntb.html",
+                "published": "Mon, 21 Dec 2026 01:02:35 GMT",
+                "fetched_at": "2026-12-21T08:11:04.847598"
             },
             {
                 "title": "Bapanas Pastikan Stok Pangan Aman Jelang Natal dan Tahun Baru - Peradaban.id",
@@ -668,6 +689,13 @@
                 "fetched_at": "2026-12-19T15:16:22.151631"
             },
             {
+                "title": "Bapanas Stok Pangan Aman hingga 5 Bulan ke Depan - agrofarm.co.id",
+                "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUkVqTzc0SVpnQjd3ajNiUUpMZWE2N29ELU9idFhJMHFSR1FQUVZZZnZIenBUQ3locm5UM1Z5aVdDZjNtQ05BZnoxdEZYbjNwNUVaazVqcmVfVVMwN185WmNpNVQwaVZSb3lXbmVmVjd1S2VYbjhRWWlDYnc0MU5UeG1kSVdMQUtxYzdVdA?oc=5",
+                "link_resolved": "https://www.agrofarm.co.id/2026/12/bapanas-stok-pangan-aman-hingga-5-bulan-ke-depan/",
+                "published": "Sat, 19 Dec 2026 09:15:53 GMT",
+                "fetched_at": "2026-12-21T08:11:04.847608"
+            },
+            {
                 "title": "Antisipasi Lonjakan Harga Nataru, Bapanas Gelar Gerakan Pangan Murah di Medan - Waspada.id",
                 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQR2VIQVFoMU5rWkxWUmdxS251cjJNdDgzY29Eek95eW04YWxLSVlMSHNqeXN6TzJ4cXc0Vks5aEpTLWRvWEF1d2JTdFQzLXNObXZGQ0xTQWN4ZTM1UFNzSV9nN2lyTjdXTS1RRlY1aW1xZ3NOaEl3d0Nlck84ZktLR2pzSFV1YS04UUk4cXlUd0ROaENEV0FQR2tSYVJvU19Ud2ZDZjJnQWlzdw?oc=5",
                 "link_resolved": "https://www.waspada.id/berita/antisipasi-lonjakan-harga-nataru-bapanas-gelar-gerakan-pangan-murah-di-medan",
@@ -680,43 +708,64 @@
                 "link_resolved": "https://koran-jakarta.com/2026-12-19/tak-hanya-nataru-bapanas-pastikan-stok-pangan-aman-hingga-lima-bulan-ke-depan",
                 "published": "Sat, 19 Dec 2026 07:50:00 GMT",
                 "fetched_at": "2026-12-19T15:16:22.151642"
-            },
-            {
-                "title": "Pastikan Stabilitas Harga Jelang Nataru, Pemprov Sumut Gencarkan Gerakan Pangan Murah - Pemerintah Provinsi Sumatera Utara",
-                "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZG1NWlp6NVhtNWdwZG5Vd29kX01SaE45UDRoSDBpdkxnaXZ2dWZTYlNjZXFzWkNPbU4wemxUTGhyaFZxTkJJSXZjS0NMenhocUx1WURLM2NHWnBBRS1UTTVrVGJudGlmSlJxRVVCU1lvM0RWNnV2clRlbDZXTnZFUTdHX0FwT0YxMWc4RzctTXYzeXR0Q0tlQTFRSlFReDJfUlo2ekxDU1drYVV2cUxPRWlUQjZFYl9VdDEzVERvWDZjdw?oc=5",
-                "link_resolved": "https://sumutprov.go.id/artikel/artikel/pastikan-stabilitas-harga-jelang-nataru-pemprov-sumut-gencarkan-gerakan-pangan-murah",
-                "published": "Sat, 19 Dec 2026 06:55:07 GMT",
-                "fetched_at": "2026-12-19T09:46:07.774664"
-            },
-            {
-                "title": "Bank Pangan Kurangi Limbah Makanan - Kantor Berita Kemanusiaan",
-                "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83LUVOM0J1ZmhfbENydmdSbU1XQm0wdFdwSjNqR2RILTJXN1dVWUpvYkhNekhCWTQ5YnFhbGd1ZFhFcVJTNmpjanRnaU1JRF9OYTVadGQteTl2V1dWV29kcngtQ0FVOXMwakE?oc=5",
-                "link_resolved": "https://www.kbknews.id/bank-pangan-kurangi-limbah-makanan/",
-                "published": "Sat, 19 Dec 2026 06:00:32 GMT",
-                "fetched_at": "2026-12-19T09:46:07.774696"
-            },
-            {
-                "title": "Bapanas Pastikan Stok Pangan Aman hingga Tahun Baru 2027 - cwibc.co.id",
-                "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTkN4UUFzVl9MVEhvMWprUlFjbWRqMXFnZ25QZzRoTzNUZXJLb0t4S18zaFNxbjdpemNFX0ozWWUzbHMtX0NlS0lwT1U4U0FUV1ZfX1dXa0VsOTJqNzNtcjNaSEM0WTllVFlBcTNISGNOY0ZqUy1jdS1jaWEwQlNmN05n?oc=5",
-                "link_resolved": "https://cwibc.co.id/bapanas-pastikan-stok-pangan-aman-hingga-tahun-baru-2027",
-                "published": "Sat, 19 Dec 2026 05:37:48 GMT",
-                "fetched_at": "2026-12-19T09:46:07.774675"
-            },
-            {
-                "title": "Stok Gula Nasional 1,9 Juta Ton, Bapanas Intensifkan Distribusi Jelang Nataru - InvestorTrust",
-                "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTVPR0VleXNFa2xpOVoyZVg3cFdlb19kby1YWldHT2J4cWZnV2pxTHh6cjh3R0E5cWowd0p0akZ5WlpnUnlhNnlQdXpJZWFxVDVrNmtYWGRYZ1ZhTl9XeDZLTGs4ZmlTQnlTa2cxdFNFQVY2cktJWjZqQjlDRGMzMlpCOW1CLWRYTnloZHdLdVAxWEpVZW5LSWo4bWN6d3UtUDM3LVZ6Wkw4MWNqZTI5X1JIWmoyVVNn?oc=5",
-                "link_resolved": "https://investortrust.id/national/126126/stok-gula-nasional-1-9-juta-ton-bapanas-intensifkan-distribusi-jelang-nataru",
-                "published": "Sat, 19 Dec 2026 04:31:00 GMT",
-                "fetched_at": "2026-12-19T09:46:07.774689"
             }
         ],
         "Perum Bulog": [
+            {
+                "title": "Jelang Nataru, Perum BULOG Cabang Madiun Pastikan Stok Beras Aman dan Perkuat Pasokan - Grafika News",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbUZjXzF1YVhvTjJVd0tXOS04dUVDM2JFUG9GTHdqSXJGa29UUXF4OVgxckplZkhsRzE2U2N6cF9yRXB6aTJYZWdsRU5reUY1b3VLSUdqM2Z6OTRwdzJUcTlIY2c5QVdWYjVZZXYtWFFWTHlNUlJtbnI1MTluMmRJcXEtNS1ON2NlcUgwU3dULU9uYmxGOThocFY0YlZ4aEM1a1FjREhlOVJ3WnlGV0Z3dDhNZS1DcW91REpOZA?oc=5",
+                "link_resolved": "https://grafikanews.com/berita-jelang-nataru-perum-bulog-cabang-madiun-pastikan-stok-beras-aman-dan-perkuat-pasokan.html",
+                "published": "Mon, 21 Dec 2026 07:47:50 GMT",
+                "fetched_at": "2026-12-21T08:11:05.359704"
+            },
+            {
+                "title": "BULOG Cabang Madiun Jaga Ketersediaan Pangan dan Dukung Stabilitas Harga Beras Jelang Nataru 2026/2027 - Madiun Tourism",
+                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMVhuQ2dXMGNneE5KNVFQZGdXUmJnSUZncFlnbm9JV2tCb04wQlBHMGlyZG5NM2I0T0hjTl8xME1UTGVXS0pwbGEwdUdCMGtrREVtblFDVV91bjdwMjdRbjdMaTZKUXBXVDdWNVlHXzFKQmZDeDAwc0tCcFQ2LTNGbk1TSVJUdnA0SnNxM3lKYXdqVk1tczlSU21KLURzVDVLdWtEcnRfNVAxLWN5OVlkazRJemxjNlQ4Y2Q2SG1LZ05lcEMyU0gtVw?oc=5",
+                "link_resolved": "https://madiuntourism.com/bulog-cabang-madiun-jaga-ketersediaan-pangan-dan-dukung-stabilitas-harga-beras-jelang-nataru-2026-2027/",
+                "published": "Mon, 21 Dec 2026 07:43:38 GMT",
+                "fetched_at": "2026-12-21T08:11:05.359710"
+            },
+            {
+                "title": "BULOG Catat Rekor Stok Beras 5,34 Juta Ton, Serapan Petani Lampaui Target 108,88 Persen - Mnctrijaya.com",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHY1RFFHSlNTeVNPdjdtZkx6QjNSQnN3MTBpdnYtT2s2Q3RQRjd6aDR5TlhfNGpOb245X0kzMHRLQjdHRVJHLWo1a216dC02SnVKVmdBSDF2dkRJTE81UHZWbTIyd2lfeU5XMTJDNi1GY0tOUl8tZFJYak5mNm1VRWY2djViR2lfMVVyeHJIcFJnOXhXYkVoZ3hUTEVvQVFyTFRR?oc=5",
+                "link_resolved": "https://www.mnctrijaya.com/news/detail/79187/bulog-catat-rekor-stok-beras-534-juta-ton-serapan-petani",
+                "published": "Mon, 21 Dec 2026 07:36:00 GMT",
+                "fetched_at": "2026-12-21T08:11:05.359718"
+            },
+            {
+                "title": "BULOG Surakarta monitoring penyaluran beras SPHP di KDKMP - ANTARA News Jateng",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOam9xVXNpaXhPRkNUdU5rTzlPdVRkUDUzNUJqRndqUTRkc0NBb3hqbFVGWFdpN19WVjFlaDdVUkdMR0RVbDZjVE42ZWFnQWxGZ0ZCQkVOa2hRbWhZeU1ia1BYUkpFZ3QxUVBadlBvVDI0cm5PWHJ3QzFkemx3NXpVQmloeUNkQy0wdWw5ckRhV01vMXFYWHM2S3I2ZEpjSUI3QVd3?oc=5",
+                "link_resolved": "https://jateng.antaranews.com/berita/659735/bulog-surakarta-monitoring-penyaluran-beras-sphp-di-kdkmp",
+                "published": "Mon, 21 Dec 2026 07:24:53 GMT",
+                "fetched_at": "2026-12-21T08:11:05.359707"
+            },
+            {
+                "title": "Stok Beras 4,1 Juta Ton, Nasim Khan: Bulog Harus Pastikan Serapan Petani Optimal - FPKB DPR RI",
+                "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTy1DcmxuUl9QN0Y3a0hrWE5SSGtjcUdKdHZrdVhmRG5kMGtWT0d1Z0dRMkFaT1dJbVRuRnFYYlRjOUxuMG00ZjBSR3htR2VLOHpLbHQ3Wmd5VEJRR05VaVJ4RU92YUhwNHlFUjFyM3VIVi1MTEJScGdHa1JFR1lWUTN2YVBFMGE3Qnh5c2U2Vm1MSVV0bzBIQ3Rzd0txV2lTM28tNGJYNWhscGVvd1NOSXZVSGowQQ?oc=5",
+                "link_resolved": "https://www.fraksipkb.com/2026/12/21/stok-beras-41-juta-ton-nasim-khan-bulog-harus-pastikan-serapan-petani-optimal/",
+                "published": "Mon, 21 Dec 2026 05:15:59 GMT",
+                "fetched_at": "2026-12-21T08:11:05.359715"
+            },
+            {
+                "title": "Kerja Sama Bulog NTB dengan 50 KDKMP Sudah Salurkan 413,65 Ton Beras SPHP - EkbisNTB.com",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQkRPRDhKUGt4ajVHZFR1eXFkaEUxT0w2MEQ3V2JUdmNnMU03cWFyZGhTcWM5WnhsaU44QnU2YUwyeGVhVjNPZm5MdVhMVHM0WmZrNXdLcGlJaExyeTdibWUxcVpPbC15eHpvTXVVdlJfR0hnTzVCWGhhc1kxbjJJdzc4bUdUVnp5TXVRWmVTWEFXc0NVM29XVFRUOUZMVGg3YUFOeTI2Mlg?oc=5",
+                "link_resolved": "https://ekbisntb.com/21/12/2026/kerja-sama-bulog-ntb-dengan-50-kdkmp-sudah-salurkan-41365-ton-beras-sphp/",
+                "published": "Mon, 21 Dec 2026 02:28:20 GMT",
+                "fetched_at": "2026-12-21T08:11:05.359726"
+            },
             {
                 "title": "Bulog Janji Beli Beras 4,4 Juta Ton di Tahun 2027 - KONTAN",
                 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHRWMjFHRWpvQ1dyX2hIOGUwOWJhWjdPcHdfRk5yMnZkbTJsazFFTjd0SUNKQlpaZXgxZVBRbDhkaXRBOWMwb2VXOGZ4VHV1YVZMMlMyTy1OdnRVV1Zyc0dscW5ObTZ3R3JzaEJjRm9ZdElIdUV5MkY4bWFtdkZMaW5iZ0pNMXpoYVE?oc=5",
                 "link_resolved": "https://insight.kontan.co.id/news/bulog-janji-beli-beras-44-juta-ton-di-tahun-2027",
                 "published": "Mon, 21 Dec 2026 00:18:44 GMT",
                 "fetched_at": "2026-12-21T01:44:28.553383"
+            },
+            {
+                "title": "Stok Beras Melimpah, Program SPHP Tak Lagi Pakai Beras Impor - pasardana.id",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTk9pR1NWWnZLTldRMVJIU1RIZmtnY3VfbFJldjhpZnNLU0gyckdVYlhBdnVacFNTQ0JaanhORXJpLVlqY3llMjFaTkg5T1pOMmRZSHJ3N2U1ZVhMVjV1ekIzOWZObVd0SGxpRzByYllTc2NTWlY3WXp1S1hCS2JCMVZkeDVYN3JOZU1PM0x4V2tDM293MDR6OTl4VzQ?oc=5",
+                "link_resolved": "https://pasardana.id/news/2026/12/20/stok-beras-melimpah-program-sphp-tak-lagi-pakai-beras-impor",
+                "published": "Sun, 20 Dec 2026 17:03:00 GMT",
+                "fetched_at": "2026-12-21T08:11:05.359723"
             },
             {
                 "title": "Bulog Pastikan SPHP Tak Gunakan Beras Impor - MetroTVNews.com",
@@ -745,6 +794,13 @@
                 "link_resolved": "https://tribratanews.polri.go.id/article/kapolres-sikka-tinjau-gerakan-pangan-murah-bersama-perum-bulog-maumere-di-mapolres-sikka",
                 "published": "Sun, 20 Dec 2026 14:30:00 GMT",
                 "fetched_at": "2026-12-20T18:09:30.552726"
+            },
+            {
+                "title": "Perluas Akses Beras SPHP, Perum Bulog Perkuat Intervensi Wilayah 3TP - Tribratanews",
+                "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZUI1c3AzWFo5YlFsMy1kdm5FTnpwMG1oLWpDd3JFUUVad2F1V3plZEQ2UnZJODlpVGl3SzdFYXM2dnVyMl81bnJMbzVNNmFvLXZrdXI4YjlSUUZMRi1SYzg5Qk5UTll6a2ZxQTBNdkRGZ0ZWUnp3M1V3WDJOaC1MbjZzSU9HQkVwNHh0V29ZUTBFN3FNWnZkRElVNExjaEJqdXVnWXFndGRtZWlk?oc=5",
+                "link_resolved": "https://tribratanews.polri.go.id/article/perluas-akses-beras-sphp-perum-bulog-perkuat-intervensi-wilayah-3tp",
+                "published": "Sun, 20 Dec 2026 14:30:00 GMT",
+                "fetched_at": "2026-12-21T08:11:05.359688"
             },
             {
                 "title": "Sambut Natal, Bulog berbagi kepada 104 anak Panti Asuhan Pondok Taruna - ANTARA News",
@@ -794,62 +850,6 @@
                 "link_resolved": "https://t.co/TPkUNHV1fw",
                 "published": "Sun, 20 Dec 2026 09:37:04 GMT",
                 "fetched_at": "2026-12-20T13:58:00.718683"
-            },
-            {
-                "title": "BULOG Berbagi Kebahagiaan Natal dengan 104 Anak Panti Asuhan - CNN Indonesia",
-                "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNGpseWVBN2FkUGFKTVdZdVZpbTh2Z0hOZXlHSXQ1YzRYR1lsRUd6OHhpT3RlRTFUYVlLSUkwOGRWWl93ZDg3WUNUZG1MV29NdmFTMFBCTEdZcExUaGVkZEdSTUszU3poQmJxWE55aDl1NHAyV005amMzbmxHOFIxREFWTHo3WWVqdEh1T3VEQW14S21KNTJOS25HRlhCZ0F3c25sWGxoaEgwV2Z1NS1PbGprR0MyMmc4d1hER1RjZVhrcTg?oc=5",
-                "link_resolved": "https://www.cnnindonesia.com/nasional/20261220151029-293-1441106/bulog-berbagi-kebahagiaan-natal-dengan-104-anak-panti-asuhan",
-                "published": "Sun, 20 Dec 2026 08:14:58 GMT",
-                "fetched_at": "2026-12-20T13:58:00.718681"
-            },
-            {
-                "title": "Stok Beras Bulog Capai 4,07 Juta Ton, Tak Ada Impor hingga Akhir 2026 - IDN Times Jabar",
-                "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM2FHd2N0QkdRMkNyQ0RPaUxzYW1QaUFzV1p0aVllUUxOTURoNHlFQnd1STI3RVhZX2dUam9yYzhuWkh1QWNPYUE3ZzBwd0JBN09kZ1dBOXhzS0pSbVQzdzZ5Qmtsd3g4T1N5YnlsRGlOOU9ZUC1HNVRESENmalBlNk9lZ051SXlnZ1I1eDJyRXlGQXYyUjBiVFQ1N3Z6cFV3VHZnNEYtNWFkaU1qQzBFNTVOZVFHQzA4cGxDTzZpdXh3NjI2TFHSAcsBQVVfeXFMUHVTaEtDSm9pUExnSll2bnJrNHFTTTA3UU5GendqLWxPMG42b043V1B6UjlKc0NheEl4dGpMbkRTNzNwdVpjbkR1SENWeUJEandNSGdVOXllTmdjdURjdFZrYUNUTEtSVXplRktzMkFFbVM2cXpHSEs0XzZBQnBvRHRvX1VNY3hNVWlvenM4VkZNcElhckZvcnBjYWlBc2sybWtheGR0LV81cG1ZZWlKV2NZVzBhZG1pcWFoY2pXUVU4aEU4TGxhb1U2dzA?oc=5",
-                "link_resolved": "https://jabar.idntimes.com/news/jawa-barat/stok-beras-bulog-capai-4-07-juta-ton-tak-ada-impor-hingga-akhir-2026-00-9y7yl-v1hcs0",
-                "published": "Sun, 20 Dec 2026 06:53:58 GMT",
-                "fetched_at": "2026-12-20T13:58:00.718696"
-            },
-            {
-                "title": "Bulog Diminta Gerak Cepat Antisipasi Gejolak Harga Pangan - MetroTVNews.com",
-                "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOblJCVWEyOFN5Y1czMS1WMWF4cEozcEFUREhMOUUzZnJ0bmRTazBzaFVCekRYMVBMNG1PNXVETHdIdTlZY0p0bEN2eDRraWRrM1pPU1JHY2NTc2ZURG40WHM3cnIyZUY2UGtrZGNrbmNrZW1MSnF4bDhFQ0w1OVR1QWxFa0NUUl9CY2cwMGw3TFY2MXVFMWZIejZXX1dYd2hI?oc=5",
-                "link_resolved": "https://www.metrotvnews.com/read/KYVC0JwJ-bulog-diminta-gerak-cepat-antisipasi-gejolak-harga-pangan",
-                "published": "Sun, 20 Dec 2026 06:48:14 GMT",
-                "fetched_at": "2026-12-20T07:25:48.580897"
-            },
-            {
-                "title": "Beras SPHP Turun Mutu di Koperasi Merah Putih Akan Diganti, BULOG Siapkan Mekanisme Retur - Koran Jakarta",
-                "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzRtcGUwY3hRTTJEckN4VEI0dHlhV2hGV2V5Zk5reE9kcGthbWgzSHViU1RjNEEwaWR4RGI0VUZoWmx1UUhRLVBRa3ptN1ZiYmFSek5GRVYzbmVWaWg5aDZ1dWlTTmRFTU5mNVk3VW9PYlZDQUtfLTlPZ2RLMjIzTV9vdXRNLVhqR25ialgyNGtVcmw0anB4UExHdDBrQ0x1OGIzUXprRXF4ZnBDZ2V2dWFfbU5lSWt2ekxFanFHcW5QeE3SAcgBQVVfeXFMTUw1M3lWRUY5YTJNS3RxcnE4aEdtYzZRWDdtcTgwUGpSMWZiaEQwc0o4R0VsRWZ1amFPU1hzaWZFV0FXVklYMUh4eERsdkhNcFJNbE5Pd0tsYXlodmdoaTR5NDlsV3lHM1p6VXRnR1VIN2N3MGJ2VngxUnFtRU1ETmtYaXJUeEdZblZPTnRJaXl0Y0NUU3JJTU9GbVlEalJKTFh2cFRDZVJ6UGRmUkkyMnpEQzhqcnozM3BQNnR2LWZnNVlEX0c4aEM?oc=5",
-                "link_resolved": "https://koran-jakarta.com/2026-12-20/beras-sphp-turun-mutu-di-koperasi-merah-putih-akan-diganti-bulog-siapkan-mekanisme-retur",
-                "published": "Sun, 20 Dec 2026 06:13:00 GMT",
-                "fetched_at": "2026-12-20T07:25:48.580900"
-            },
-            {
-                "title": "Dirut Bulog Sidak Pasar Atas Cimahi, Harga Beras & Minyak Goreng Stabil Jelang Nataru - Suara.com",
-                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdWxHNGVnSjA2TC1DbkI0cjVMV0U2eDM1YzMtczBPdUhQSFlVSWJYX00tZ29rXzM0blZpaThnQmcwcEJyRnZOQWhGS0ZpdmdIaGhBQjN1Q214NGtwWGxpNG9wdGVjcmVvUzlGdjhJYl9ncUg0ZjB3elNqNDZwV2NEZFBtckw3ejNleENnOWw2ZHNxMk51V0g1a3dDY3hmX3lqcmJMbU4zbTNpWHR6YWhoeUdKMGtmQmVTMGhwa2tjRVdKajhGTndNZNIByAFBVV95cUxNMjJfcElPXzVKaFloUGdZcDNlZWFSbjV5Q0tFWEZLd05tT05SWmtHQXc5anN5RWtyTXZEUGxpdWVaUFktMGVrdmRRNzdDRjhFTUtWbE5Gc0dTZl9paHk3aFJTU3pZM3FZX0NQOURPLWdPUUc1MFR2eDdCZmNzZHYwXzdaejN3SVlpeU1mbE1NbXhuUDJRUW44U0x1MVhiRVdnc0V2eHJGTnJpMXlVOWN2QWRuejA0M19mWVhjVlZaTVpGSVJON1JTWQ?oc=5",
-                "link_resolved": "https://www.suara.com/bisnis/2026/12/20/130906/dirut-bulog-sidak-pasar-atas-cimahi-harga-beras-minyak-goreng-stabil-jelang-nataru",
-                "published": "Sun, 20 Dec 2026 06:09:06 GMT",
-                "fetched_at": "2026-12-20T07:25:48.580869"
-            },
-            {
-                "title": "Bulog Salurkan Bantuan Rp40 Juta untuk 104 Anak Panti Asuhan - www.suaralandak.co.id",
-                "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4ySG1Fcm1GZFJMbkRpQ0ZFNWRMQ3JMMGZJMUVBOVI4c1F0TmpocWxReDdyaHYxZFV5QUhwOWsweGRQNTBRUFd3R2ROOEh1NXN1TDV5RWY3VjhWellOcXRiMjdaZ3RrcnNCaVAzYTN3?oc=5",
-                "link_resolved": "https://www.suaralandak.co.id/bulog-bantuan-anak-panti-asuhan",
-                "published": "Sun, 20 Dec 2026 06:08:37 GMT",
-                "fetched_at": "2026-12-20T07:25:48.580884"
-            },
-            {
-                "title": "Amran pastikan stok beras aman, minta Bulog bergerak cepat jaga harga - ANTARA News",
-                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMkRRZllKRm44d3FOWHV3dndHRUVkRi1jRE4wMmZJMG01ZHljdlduUk94X0RzNThjMlRmRTFoMEY2M3dCd1B2ZEFiWGdHS1hQYlhqNkdKdm1UNjJVaXJoR19NLTBlc2xKaGdEVGV3WmlpZFc4UUV4SEU4OE14amRMSk1aTkhTOGdsaTF1QkJFMWJmeHNVVHF1eXhnR2dKR0dwSmRCUDR4dExqNkFUN0tF0gGyAUFVX3lxTE5ZdHZQNFlIV2tOSWFHbENlVkcxNEp4UVgzQzdySW5IdGF3enZvZ0U2eDFuell2OENiSUNmcGlUNmRLbXY2X0ZITGJ1aUJaYzBLRUdwelhuTmpVbE94Z2lCVWtIS1BYVnZmQWxjRFpNcEFmbnczRVNDclJrNHlBSE9CblZwX21pcllKZTBnTDRheUdXdUhPYVhRLXZhN2tTRDJrb1ZOMDFWdlRoMmtNenEwaVE?oc=5",
-                "link_resolved": "https://www.antaranews.com/berita/5929577/amran-pastikan-stok-beras-aman-minta-bulog-bergerak-cepat-jaga-harga",
-                "published": "Sun, 20 Dec 2026 05:57:23 GMT",
-                "fetched_at": "2026-12-20T07:25:48.580889"
-            },
-            {
-                "title": "Bulog Telusuri Penyebab Harga Cabai dan Tapioka Melambung - Suara Surabaya",
-                "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPclNYcElja25fb2NpeWdsSjhNYWFFUDB0QnZOclBMMGJtTTdLTXlnZ05IWkpXU0R0SVlWMkVwUHhpRFY4aE5mRkVsQ2gzMVNDRkFSSTdxYkh3eWU1RjJ4V2JMaHp2RExrSkpLWjZhVkk5RkZ6WTJyUHpzTmJfZEtXcC1uS2N3dWU3NG5qOUFiSWEweDJvejFHWXVsSmVaV0QtY0tXd2RyRQ?oc=5",
-                "link_resolved": "https://www.suarasurabaya.net/kelanakota/2026/bulog-telusuri-penyebab-harga-cabai-dan-tapioka-melambung/",
-                "published": "Sun, 20 Dec 2026 05:29:59 GMT",
-                "fetched_at": "2026-12-20T07:25:48.580886"
             }
         ]
     },
@@ -1566,11 +1566,32 @@
         ],
         "Dadang M Naser": [
             {
+                "title": "Dadang M Naser Dorong Penguatan BUMN dan Teknologi Pertanian untuk Wujudkan Kedaulatan Pangan - Fraksi Partai Golkar",
+                "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVFpLLTNIckw0SnI2eTRqZEN4dTA2djNuNVM2YnZCa1ozd0RmS002bWFldEszVTdzNzhUMno4Ymp3enFRa0tETW1IRzl5cUlybTlkdVFGUkVpV2hmQW9KbUtuV3pMR3d2N2JvcW1UOGllbVg4NjYyU1pLQlY0Qm9sYXdLWkt2M1E1OVZLeHZ2SFl3allsQjYxbi1pZG5iNDRXdnZ0UTZ2U2JxV1hBQWJoZlRQa3J0X0xiZ1ZPZGNTbENhcnRxT3NR?oc=5",
+                "link_resolved": "https://fraksigolkar.com/read/2971/dadang-m-naser-dorong-penguatan-bumn-dan-teknologi-pertanian-untuk-wujudkan-kedaulatan-pangan",
+                "published": "Mon, 21 Dec 2026 05:28:05 GMT",
+                "fetched_at": "2026-12-21T08:11:19.135099"
+            },
+            {
+                "title": "Garam Industri Masih Impor, Dadang M. Naser: PT Garam Harus Berani Modernisasi - Golkarpedia",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbVhTTFBteWloaDN1S0ZRbUh4bGo1Q1FOZVl3TWpRRjZMUTVKeVkyOTZvY245dmxoMHNjUXRQRHJMczBRcl83NGdSLWhTb0pJNUY2c2QxN1QxbmNwZmFFUzNEUmV1NmlBcjl3b1hUVHlIQ2xsdWg2TE02ampHdW5oWUlTd1BaYTAwVi1LTmU0UHg5blVHWTBaMGFNWE9hNXppc1E?oc=5",
+                "link_resolved": null,
+                "published": "Mon, 21 Dec 2026 03:31:05 GMT",
+                "fetched_at": "2026-12-21T08:11:19.135115"
+            },
+            {
                 "title": "Dadang M Naser: Indonesia Negara Maritim, Mengapa Garam Industri Masih Impor? - Fokus Satu - Fokus Satu",
                 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUxlaUsyeDl4TlRsTmU3U3ZkVU43Z0sySWVkWmxaOGxyWFp5czVFTER4eGN5V1RhMnoyaVZmdnBsenRhb212UU8wb2dzenM5ckxReld5dTJFZ09LdmlGbkxZZGM0eVFqdV96Vzh1cC16N21zeWpIWjZlSnhBNjB1OTUyMDJtbVJScGwxSG9DYUpSdXdGMUZlUGJWVGlmZ0lUSW1KSEFWaU9VdG83WXJzYTBvWmM4WHZiVXBJ0gHAAUFVX3lxTE8tVDIwUWpCVGk4dFd6UE52bDFRZVBRMTVzQkdBY1VLU2JveUJwY2FKZGwwZEFSOWZaUXp4SHdBR0lIVnJmcGMwWlhDZGdEcm5kVkJtZXdhTVZnTE94dDMzeGJ6cjB0US1TZUNEOUJhTkZZVVFlOGhwNUVzdmZHZkJrSHZIRlpkNHFkXzJJQVk0OG9yTzUyc3duaDVyOG5FUDExT0hlLWZLc09SUkJjMFB0QUVzdTMxa3NtSUVBNF9WYQ?oc=5",
                 "link_resolved": "https://www.fokussatu.id/nasional/9518064156/dadang-m-naser-indonesia-negara-maritim-mengapa-garam-industri-masih-impor",
                 "published": "Sun, 20 Dec 2026 07:51:00 GMT",
                 "fetched_at": "2026-12-20T22:02:03.984945"
+            },
+            {
+                "title": "Dadang M Naser Dorong Modernisasi PT Garam, Targetkan Indonesia Mandiri dan Berdaya Saing di Industri Garam - Fraksi Partai Golkar",
+                "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVUpsUHVEenRQVmRSUmJDRmZQMlZueHB0SUpPSlVVZHRvX0ZZQ0JZNGxaUlJsMmtIeUI5Y0xEZm1jb0xGSWUzd2k1NGJWeWxnMGZaQWxNY012NkRKR0xKRl9UeWNUNG1BVkhzeVJTc054MmM2c2g3Wndqa0FxVE9NV0JYd2FVVHNWQ3lyV1VLcGFPMmdsUGxOeTI5YkV4dWFsNG5aWDVZdDI5NGlFZXFjMFFzZ01EWFFrR2w4U2R5WXIySlhCUHlxNk0xbERrSVNvWmJZWS1Jc3pKLVJtTkJCZlRDQ0Z0ZFU?oc=5",
+                "link_resolved": "https://www.fraksigolkar.com/read/2968/dadang-m-naser-dorong-modernisasi-pt-garam-targetkan-indonesia-mandiri-dan-berdaya-saing-di-industri-garam?page=3",
+                "published": "Sun, 20 Dec 2026 06:44:22 GMT",
+                "fetched_at": "2026-12-21T08:11:19.135118"
             },
             {
                 "title": "Dadang M Naser Dorong Modernisasi PT Garam, Targetkan Indonesia Mandiri dan Berdaya Saing di Industri Garam - Fraksi Partai Golkar",
@@ -1662,16 +1683,23 @@
                 "link_resolved": "https://golkarpedia.com/dadang-m-naser-bongkar-persoalan-perhutanan-sosial-di-jawa-70-persen-dinilai-tak-berhasil/",
                 "published": "Sun, 22 Nov 2026 11:29:46 GMT",
                 "fetched_at": "2026-11-23T22:20:19.962011"
-            },
-            {
-                "title": "Soroti Penyusutan Hutan di Jawa, DPR Minta Evaluasi Kebijakan KHDPK - law-justice.co",
-                "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdXdvYjA0U1lkZzdhSVZkMFRjZGR2TDNFTUQzbjZ5UUM5c2htWk1sZGZyZDBUblFiUFIzdzVyVDRsRTVRSUpOT2k5bjB6ekJpMWVNejFYSTdVSldyNGhNMFR3N3FRYW51V21GUGs0RkR6eUtTT0h4WldoNHYwaVVJODFBUUhvNnl2NGQtX2pCWmpPeklRek94eFBSSjB0QVNfd1RIT295UnA0aENnVnc?oc=5",
-                "link_resolved": "https://www.law-justice.co/artikel/213893/soroti-penyusutan-hutan-di-jawa-dpr-minta-evaluasi-kebijakan-khdpk/",
-                "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-                "fetched_at": "2026-12-10T04:56:41.977841"
             }
         ],
         "Siti Hediati Soeharto": [
+            {
+                "title": "Tinjau Huntara dan Beri Bantuan Buat Korban Bencana di Tapanuli Tengah, Titiek Soeharto Apresiasi Polri - Tribratanews",
+                "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWlVqRVNCcjRZVEtVRTBBLXhsVFo5eWJRQVF2a2kzclV1dVIwRm45RDNfWTBRS3FjMTJrYndFR1UxRjhIenEyM0NBZEl2U1VDMVdlSS1jUlUtT0pzNERETkhWenFaejFuOUhPNGljNXg4OFNydkRrZHVVcHVLcjY5bFNFQTFOcVB0ajNSa1JLMXJCbDNSSXF6dUhsREhQNzVLQWM4aXdtVGNZYU1vaW5RQVNoM3J0ckk1SWtjNVM1aXpLMVBHeTE2S3NCeGV0LWUwR09iLW53LXZnMnc?oc=5",
+                "link_resolved": null,
+                "published": "Sat, 19 Dec 2026 16:21:53 GMT",
+                "fetched_at": "2026-12-21T08:11:21.079960"
+            },
+            {
+                "title": "Kapolri-Titiek Soeharto Tinjau Tesso Nilo, Pastikan Konservasi Gajah Aman - Tribratanews",
+                "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRnZMeWlFcHppa0FRaC1tdGlVTWt4M3NrSEFrU1hKZndtZVJqZUZZcjhrUUVHNWowSHdFbjY5VTgzLTZKNTV5VFhYRUl1al9ydGQzd3N2WnczVVB1b0pWaDFRU0owQ1ctWkk1Z0Q0WVVLOFFjdDJ3ZVZWNDVERl9GZGpUSFZyQXBjMEZJUkZXWHJDSTIzYUZYNm9oOXFzVmlXUnNrbFFBTldJLUhHcFBmQ19KRQ?oc=5",
+                "link_resolved": null,
+                "published": "Sat, 19 Dec 2026 11:58:50 GMT",
+                "fetched_at": "2026-12-21T08:11:21.079976"
+            },
             {
                 "title": "[HOAKS] Presiden Prabowo akan Jadikan Titiek Soeharto sebagai Ketua DPR RI - Tribratanews",
                 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS3h1UDM3d3otejFoQjVRdW8xaWZVWlhqR2U5djJwN2lpRWJ6TGc4a2xaTjdMei02X1BRRjFUdWJWb1F5b3d1VnRURHR0ZktPZWJNWHE4RmRRY0dLcDBtZVE3Y2ZTcG5iUkFHWTN4bUhMVWx0dThjTC1yLUx3eG9pX0tNZEhxUTZ1Yi0yNC1SM2VQbEhhTVVtMU1QQjlxX01fV1ExcDdYZ2RVQjd6c2tDdnY0aw?oc=5",
@@ -1797,20 +1825,6 @@
                 "link_resolved": "https://www.gerbangkaltim.com/tinjau-tahura-bukit-soeharto-titiek-soeharto-desak-sanksi-berat/",
                 "published": "Wed, 02 Dec 2026 12:19:25 GMT",
                 "fetched_at": "2026-12-03T15:26:25.099002"
-            },
-            {
-                "title": "Titiek Soeharto Kejar Swasembada Bawang Putih Lebih Cepat - insidelombok",
-                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZnVEaUhEMG5wbEo4bWstY2lfVDdIWjZrR0FaRVA0U3kycnlQOGFITC1nbndpcktId2hVZFNBa2hZRzFJQWdMbnozNkxSZkxSYzhidk14dkJ6MmQyVE9kRi1ha2RscmQyTnF3THBUX3JkekFPb1ZmbllMRGg5M3dXRFRCMnhpOWpt?oc=5",
-                "link_resolved": "https://insidelombok.id/berita-utama/swasembada-bawang-putih-panen-raya-sembalun/",
-                "published": "Wed, 02 Dec 2026 12:07:59 GMT",
-                "fetched_at": "2026-12-03T15:26:25.098996"
-            },
-            {
-                "title": "Titiek Soeharto Minta Pencegahan Karhutla Diperkuat, Datang Tinjau Tahura Bukit Soeharto - RADAR MEDIA",
-                "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1FSbVA5Q3NHSi1KOC1qMlY1RUhaQmQzOUE5TWQ5OGhwYXNxU1Vwa0RjQkM2NGc1bTNuOUQyNzRFakU0dU8yTTZwS2toakFCeDdrSEJvQmV6bEpPZHA3a3dLLWE3c1BZVHpNZW9kV01kUzVDRjMtYXlZY1NMTjYzdXBzWHJJM1dnSWc1RWd6R3ZqbF9tUnpoR2M5WGU4ZkdSaU9HWUk2Y1E3dGJCMTFr?oc=5",
-                "link_resolved": "https://radarmedia.id/titiek-soeharto-minta-pencegahan-karhutla-diperkuat-datang-tinjau-tahura-bukit-soeharto/",
-                "published": "Wed, 02 Dec 2026 08:13:22 GMT",
-                "fetched_at": "2026-12-05T08:39:29.028437"
             }
         ],
         "Darori Wonodipuro": [
@@ -2471,6 +2485,13 @@
                 "fetched_at": "2026-12-20T13:58:28.520068"
             },
             {
+                "title": "Hindun Anisah Dorong Akselerasi Satu Desa Satu Penyuluh dan Afirmasi bagi Eks PPL - Radarbangsa.com",
+                "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXkxNi1zbUh3ZE95andpbjI4aHZvcDQ3ZzJOSnROOERFdXBuNVp3OUpuTDV2RkJmYXQ5OXJneTBCQUZaNGRaSXUxQVgtQlVNTTk1SW9BZDQ5SFNiMlBjREZMRHVZUm5HTk9OU2p5Z1BSWERRUjdidm9ETm1jQWl1dnAwTThweG5FWHRYdkxiVm9DWkJuU2Q0YURYTkIwWV9BUVZ3dUtyVGRCdy1xakl4U2IxM1h0Tl9FNmhrNQ?oc=5",
+                "link_resolved": "https://www.radarbangsa.com/news/64458/hindun-anisah-dorong-akselerasi-satu-desa-satu-penyuluh-dan-afirmasi-bagi-eks-ppl",
+                "published": "Sun, 20 Dec 2026 08:30:00 GMT",
+                "fetched_at": "2026-12-21T08:11:35.005469"
+            },
+            {
                 "title": "Hindun Anisah Dorong Akselerasi Satu Desa Satu Penyuluh dan Afirmasi bagi Eks PPL - FPKB DPR RI",
                 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDJHY29DalRlWWt5QURfMDlfMVNPX2JaWGdXVEE1ZXJvelN4Rm12ekpRUkdGbkh0RU1HZ1NJVWhFZGZZRWdicEhjOGVPeDFaYjVLY25TUUtvMExfUXlZODhtU3Zja1JqV3ljZ2VjWEc2SktyZFFNbkJ5WFBOSi1TanVuZEFIeDdpdjJWNVdFVkdPRnVCd1BQU2k0YkNEV0lkbzlOQUlyLS1seFpvbldqNzUxREZjZzY2Y1o4?oc=5",
                 "link_resolved": "https://www.fraksipkb.com/2026/12/20/hindun-anisah-dorong-akselerasi-satu-desa-satu-penyuluh-dan-afirmasi-bagi-eks-ppl/",
@@ -2595,16 +2616,16 @@
                 "link_resolved": "https://berita.jepara.go.id/radio-kartini-jepara-gelar-dialog-perlindungan-anak-bersama-dpr-ri-dan-kpid-jateng/",
                 "published": "Wed, 09 Dec 2026 15:21:00 GMT",
                 "fetched_at": "2026-12-10T20:31:58.765753"
-            },
-            {
-                "title": "Pengadaan 1.000 Kapal Nelayan dari Inggris Disorot, Legislator Ingatkan Jangan Ulangi Kesalahan Masa Lalu - Kedai Pena",
-                "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWUItLVhTSExScmlwZkdRSXVPT0QzTWJkSG5uekYycnFQTHgzcjFlQXI4UGhaWVNGOElYdVRqUEp4cVcxall2alFBTXh0ajZkN0FZbGRzdzZycEc0X3pSZGpSUWFCd2FGUERXUzUyQ0xpNmRKNXppSEFzdVRqZXZVaXVVWTl4NV9pOFB0eUJOZ0JQcWcwcUFDNk43cmpRNTZwSmRSbm1qeEluQUl3ZHpFQUp6RVp4di1SLW1SMV9XZElnb1kzSm1Oc3J4OA?oc=5",
-                "link_resolved": "https://www.kedaipena.com/pengadaan-1-000-kapal-nelayan-dari-inggris-disorot-legislator-ingatkan-jangan-ulangi-kesalahan-masa-lalu/",
-                "published": "Tue, 08 Dec 2026 06:24:38 GMT",
-                "fetched_at": "2026-12-11T10:44:36.555397"
             }
         ],
         "Usman Husin": [
+            {
+                "title": "Komisi IV Usman Husin: Seleksi 70 Ribu CPNS Kemenhut Harus Transparan - FPKB DPR RI",
+                "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQamxfd25iekpHN1lBb2FDRXZWNnJ1ZDJfODVWWWNKeml1aFgyeFpMQ0RVdi1RNktNakdTVXZXR2tURnh6bk1oanhwelRRVGF2UnBGeVFrYmxsU1hnWWZnUHZyN2p3bWU1N25DWVN4aHhtUmpubW80RndWNWU1dnR6eWlyS1VOa3pmU1Q5Y2FTTThMQkRGSlNaTVpHWkxIR0kzRUhtaThFVUZBQQ?oc=5",
+                "link_resolved": "https://www.fraksipkb.com/2026/12/21/komisi-iv-usman-husin-seleksi-70-ribu-cpns-kemenhut-harus-transparan/",
+                "published": "Mon, 21 Dec 2026 05:10:56 GMT",
+                "fetched_at": "2026-12-21T08:11:36.003791"
+            },
             {
                 "title": "Sambut Natal, Usman Husin Salurkan Bingkisan Beras untuk Warga Haumeni - Jarrakpos.com",
                 "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTg1ZUl0ekltajU5cVVXYlVzd2xCV0ZHcmI1MEx3eUpKN1NGYUlldTZjUjhNOEJCYWpSTnZOWTN0ZG9ZUXAwdThhbTZld3lnUmJSTWZuTDJ1UjJMU3BNMGRVTUZrM19NdGFFRnhtOTdjQnpyZXEzNlB0QWxYamMzams3ZzNlUjBLYXM5elJfem51Si12UjR4ekUwcHU?oc=5",
@@ -2737,13 +2758,6 @@
                 "link_resolved": "https://www.jarrakpos.com/fraksi-pkb-dpr-ri-setuju-perubahan-uu-provinsi-ntt-usman-husin-sampaikan-catatan-penting/",
                 "published": "Tue, 08 Dec 2026 12:03:37 GMT",
                 "fetched_at": "2026-12-08T15:03:31.229464"
-            },
-            {
-                "title": "Usman Husin Soroti Kesiapan Ekspor Produk Indonesia, Pemerintah Diminta Lindungi Petani dan Nelayan - FPKB DPR RI",
-                "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUndRNWU2Q0xlOEtoWG9GTkdwM25YYjQ3Z1l5OUdSbXFJcVUzNzdOWkFRLUl0anJSSm5sOHAzdU9zX19DR2QwRERxWlNRV0ctUUowdXJLYXktTXhudHVOR1RwVmFpbVZKNU5SRFIydnRxZzREa1lGWVhkeUtoOVlNRTlYNFNlUWJfWm9hTDVmR2U3Z1VmQTlEZlJNZVY3S3JIb0dCM2c0V3JRU082RDlGZFgzSlRILVZyWWN6Y20zZmd6M0JVQUt3a1pZTThYbXlGeEE?oc=5",
-                "link_resolved": "https://www.fraksipkb.com/2026/12/07/usman-husin-soroti-kesiapan-ekspor-produk-indonesia-pemerintah-diminta-lindungi-petani-dan-nelayan/",
-                "published": "Mon, 07 Dec 2026 05:07:24 GMT",
-                "fetched_at": "2026-12-07T14:30:41.152188"
             }
         ],
         "Rina Sa'adah": [
@@ -2801,11 +2815,25 @@
         ],
         "Slamet": [
             {
+                "title": "Polri Gelar Sidang Etik Listyo Sigit dan Slamet Uliandi pada 25-26 November - Media POLRI",
+                "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcXVHWTIwYTg4LWZ6T0p3bW0yZTJqcDZhbmZMZXFzaDY1c2Y5MlBmRzJwNDU4dUtUa0h3Y1dLdXpKVy1aZndmNTJIclVjYzRlay1aNnh2WGpHTW5IVlFkNGVWLTlLY1dLSFRPRG1MNjVVWXpSR1ZqME1hb09KaF9ITDBfOXhqUU5ZeFRVUmpWR0otUlhYY1lYNEIxT25uQ00?oc=5",
+                "link_resolved": "https://mediapolri.id/polri-gelar-sidang-etik-listyo-sigit-dan-slamet-uliandi-pada-25-26-november/",
+                "published": "Mon, 21 Dec 2026 05:12:46 GMT",
+                "fetched_at": "2026-12-21T08:11:39.050464"
+            },
+            {
                 "title": "Jadi Benalu Negara, DPR Dukung BUMN Dipangkas Jadi 70 Entitas - BukaMata.Co",
                 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjZ0dGpMUElKYWt3TElxWVpnTmJPOWQyeXlzbGEtU3RlbWVRSXFTS2M4WllmS2xKaURIV2o2U3N5X1VLWks0VmdVY1Z2SDEyQ1hXXzRNSkkxZWJRN1V0aHdhb2MzcTRhb3JHUFRPMlNWTVNzS3BrcVctRTkteUV0Z24wc0VlZWxfcFBOZ0Q0RWlnYk9zQjZkLWxuM1FJUkVo?oc=5",
                 "link_resolved": "https://bukamata.co/parlemen/501315967/jadi-benalu-negara-dpr-dukung-bumn-dipangkas-jadi-70-entitas",
                 "published": "Wed, 16 Dec 2026 04:53:00 GMT",
                 "fetched_at": "2026-12-16T06:14:29.782271"
+            },
+            {
+                "title": "Jadikan BUMN Lebih Profesional, Komisi VI DPR Dukung Perampingan 70 BUMN - Ipol.id",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVZjYWJvX3l4V2ZDVS1zb213aVhsa0xHQjVjaXk5VFAyakJaRFdzSFdPczJ0dW1GN0h3QzF2NjlFbEp0d0F3c2RmVHo0MFZ6NFkyS0ptTEg1ZXhuZnI5UHpXa3p2R1JUZENOc1djVUNTcVo1aXRTQ0lhZkZsN1dzWEVsWHRTdG5uNGdDX3VidVE0SHRHR0pXWnVtOEs?oc=5",
+                "link_resolved": "https://ipol.id/2026/12/jadikan-bumn-lebih-profesional-komisi-vi-dpr-dukung-perampingan-70-bumn/",
+                "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+                "fetched_at": "2026-12-21T08:11:39.050490"
             },
             {
                 "title": "Made Slamet Pastikan Pembahasan Raperda Sumbangan Dana Pendidikan dari Masyarakat Dihentikan - gesuri.id",
@@ -2925,23 +2953,16 @@
                 "link_resolved": "https://mediapribumi.id/slamet-ariyadi-takziah-kepada-keluarga-siswi-sma-di-malang-korban-dugaan-perundungan/",
                 "published": "Mon, 30 Nov 2026 14:37:09 GMT",
                 "fetched_at": "2026-11-30T23:51:05.219644"
-            },
-            {
-                "title": "Berpotensi Daring, Sidang Etik Irjen Slamet Uliandi Digelar Rabu - Bloomberg Technoz",
-                "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcEt2SjJFaFNNYXpwdmI2cFF6QV93bTZoRGV3enhtUmhQXzFTYU1HMTItX3hKTXpUNktkQnFzTzJLQldBMENVbXZjdTNKMWFZazFjS3Zzd0N0QW4yR3hhTVo4bE1KN01VcWVTUUtKR1p5d2ZZVklBYTg2SDFhTDFmVTNJSFRrXzZRRWJ3UF9BN2huSW8zblotUUdzQ3RfU2IxRjl5WHltYjdMaFBWSVZDY1o4QmZkUQ?oc=5",
-                "link_resolved": "https://www.bloombergtechnoz.com/detail-news/129327/berpotensi-daring-sidang-etik-irjen-slamet-uliandi-digelar-rabu",
-                "published": "Mon, 30 Nov 2026 13:20:00 GMT",
-                "fetched_at": "2026-12-01T13:21:58.052079"
-            },
-            {
-                "title": "Slamet: UU KADIN Harus Buka Akses Pasar bagi UMKM dan Koperasi, Bukan Sekadar Janji Kemitraan - Fraksi PKS",
-                "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWjg5U01QbzEySjFReXdjc2xpWUZKbXJxOUx1TTBpQjBJV3B4a3dHUjRDOG03Q3ZSMWpCQVpIX0pCTUJCSHhnV1hVTFRiUFBEQWJrTlBtX3h2c3RNbmRCYzQ4SlR2c01TbWlacUN6a01wUmwtQkYxQXFNZlNiWEl1aVdjVHowUnYxQnA5WjVzZ0Z0Ym1xZmJESEp5WVVPeEtjcjYtVUpORWtUeG9TN1luU3d4alhhY3FranhmckVMMWFlb1k?oc=5",
-                "link_resolved": "https://fraksi.pks.id/2026/11/30/slamet-uu-kadin-harus-buka-akses-pasar-bagi-umkm-dan-koperasi-bukan-sekadar-janji-kemitraan/",
-                "published": "Mon, 30 Nov 2026 07:32:11 GMT",
-                "fetched_at": "2026-11-30T23:51:05.219631"
             }
         ],
         "Johan Rosihan": [
+            {
+                "title": "Komisi V DPR dorong normalisasi Bendungan Batujai Lombok - ANTARA News",
+                "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM3Zlby1sN2d3MUpyVUZ1OE1CWnRXRUhNREdDVy05VzQyX2M2TExyLU95Zkx1TnM3SW5FMlREa3FFSFVBQVZ5NlJobkRaMk1uT3VtVlB3MVFLQXF4SG9RVkF3VmpfMWQ3TG9sNWpzUDhzekMxeHBKX2V5aUZxcHlNNVhrSVc4eXBGTXo2NmlRNEQxSHNuTVptWFhBWTlKTGFMTXfSAaIBQVVfeXFMTTN2ZW8tbDdndzFKclVGdThNQlp0V0VITURHQ1ctOVc0Ml9jNkxMci1PeWZMdU5zN0luRTJURGtxRUhVQUFWeTZSaG5EWjJNbk91bVZQdzFRS0FxeEhvUVZBd1ZqXzFkN0xvbDVqc1A4c3pDMXhwSl9leWlGcXB5TTVYa0lXOHlwRk16NjZpUTREMUhzbk1abVhYQVk5SkxhTE13?oc=5",
+                "link_resolved": "https://m.antaranews.com/amp/berita/5930375/komisi-v-dpr-dorong-normalisasi-bendungan-batujai-lombok",
+                "published": "Mon, 21 Dec 2026 05:03:46 GMT",
+                "fetched_at": "2026-12-21T08:11:40.044464"
+            },
             {
                 "title": "DPR memastikan kesiapan operasional TPST Kebon Talo Mataram - ANTARA News Mataram",
                 "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcnR1bUd1MTFYWWZndGNLQXJqZFQ4b0F4YTdWY1NmSTYxR21YNEhLWGhETXFZa3JTMm82REhBSUh2Wk9pUTRWNEptSHBoZ1ozWFlWS3JrZHBfT29PNW0yVzhjMnpSWVpJcTBvLWx6WDFUcjk3cUlSSUltMHF5SzlxSTNNTXFISVh5VG9JMFkzSF85M0tLSVVSLXBNVDJsYU5mMUE2UnRNSQ?oc=5",
@@ -3455,13 +3476,6 @@
                 "link_resolved": "https://www.inilampung.com/2026/11/pesta-dua-trah-senayan-dan-barisan.html",
                 "published": "Sat, 21 Nov 2026 11:09:37 GMT",
                 "fetched_at": "2026-11-21T11:56:28.943746"
-            },
-            {
-                "title": "Dua Keluarga Tokoh Politik Lampung Resmi Jadi Besan, Dua Menteri Jadi Saksi Nikah - rmollampung.id",
-                "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMXNkRXEwTjBIYTlPX21kdC12SDNocm5mZmxMbm5aNlpXNHRDZ0czVDVuVmktUk5hZHFBdmdqLVFVZGprb3BMRXc5VkwwcW9ULVhmekRpN1BIbFJqMHJiNWlxaXF2XzZmTFpXWXV5LXFDb0RXN0RHdXdBZWVfR3ZDWW5pcnVOV1FsOGpCYnlyQVpYUFR5TVlrM183bGFRUWhJcDI5T1JR?oc=5",
-                "link_resolved": "https://rmollampung.id/dua-keluarga-tokoh-politik-lampung-resmi-jadi-besan-dua-menteri-jadi-saksi-nikah",
-                "published": "Sat, 21 Nov 2026 08:00:00 GMT",
-                "fetched_at": "2026-12-05T23:39:58.190787"
             }
         ],
         "Ajbar": [
@@ -3578,13 +3592,6 @@
                 "link_resolved": "https://www.newsinkalteng.co.id/2026/11/bambang-purwanto-dorong-kelompok_0991777296.html",
                 "published": "Sat, 21 Nov 2026 14:36:00 GMT",
                 "fetched_at": "2026-11-27T23:06:16.430729"
-            },
-            {
-                "title": "Bambang Purwanto Dorong Kelompok Masyarakat Kembangkan Usaha Produktif dan Mandiri - NEWS IN KALTENG",
-                "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU1NRTm81Ml9QUHA0cHZyOGVtelZxZnVDRHd0U0I2S1oyMjVTbU9pb19Ua1FucTRTaV9KLW1MdDNRbC1YMHJGYWtHc1VyVlpKU1lSd1ludEg5azBxNUdkYUZaNE04bjB3MHZrTXg3WFZDUGVkNmU1cXFkOEdodUJuRm9qcW1JM1dFT0lzY2N3YkZyS3c?oc=5",
-                "link_resolved": "https://www.newsinkalteng.co.id/2026/11/bambang-purwanto-dorong-kelompok_01911125173.html",
-                "published": "Sat, 21 Nov 2026 07:41:00 GMT",
-                "fetched_at": "2026-11-21T23:39:24.913283"
             }
         ],
         "Ellen Esther Pelealu": [
@@ -3632,14 +3639,14 @@
         "source": "BAPANAS, nilai fallback statis",
         "source_url": "https://panelharga.badanpangan.go.id/",
         "confidence": "FALLBACK",
-        "fetched_at": "2026-12-21T01:44:25.605633"
+        "fetched_at": "2026-12-21T08:11:02.107458"
     },
     "stok_bulog": {
         "value": 1250000,
         "source": "Bulog, nilai fallback statis",
         "source_url": "https://www.bulog.co.id/",
         "confidence": "FALLBACK",
-        "fetched_at": "2026-12-21T01:44:25.605633"
+        "fetched_at": "2026-12-21T08:11:02.107458"
     },
     "macro_stats": {
         "ntp": {
@@ -3647,70 +3654,70 @@
             "source": "BPS, nilai fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         },
         "luas_panen_padi": {
             "value": "10.2 Juta Ha",
             "source": "BPS, fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         },
         "produksi_beras": {
             "value": "31.5 Juta Ton",
             "source": "BPS, fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         },
         "luas_panen_jagung": {
             "value": "4.1 Juta Ha",
             "source": "BPS, fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         },
         "produksi_jagung": {
             "value": "14.4 Juta Ton",
             "source": "BPS, fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         },
         "kampung_nelayan": {
             "value": "12 Lokasi Selesai",
             "source": "KKP, fallback statis",
             "source_url": "https://kkp.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         },
         "harga_pangan_avg": {
             "value": "Stabil (Inflasi 0.2%)",
             "source": "BAPANAS, fallback statis",
             "source_url": "https://badanpangan.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         },
         "bantuan_pangan": {
             "value": "85% Tersalurkan",
             "source": "BAPANAS, fallback statis",
             "source_url": "https://badanpangan.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         },
         "realisasi_sphp": {
             "value": "750.000 Ton",
             "source": "Bulog, fallback statis",
             "source_url": "https://www.bulog.co.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-21T01:44:25.605633"
+            "fetched_at": "2026-12-21T08:11:02.107458"
         }
     },
     "scrape_status": {
-        "phase_1_agency": "ok",
+        "phase_1_agency": "partial",
         "phase_2_members": "ok",
         "phase_3_macro": "ok",
         "errors": []
     },
-    "last_updated": "2026-12-21T01:44:25.605633"
+    "last_updated": "2026-12-21T08:11:02.107458"
 }
