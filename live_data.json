@@ -2,6 +2,20 @@
     "agency_news": {
         "Kementerian Pertanian": [
             {
+                "title": "Kementan Terbitkan Izin Penggelaran Tiga Jalur Pipa Migas, Pertamina Siapkan Lahan Pengganti 22,63 Hektare - OG INDONESIA",
+                "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYUlxd1dka1pLeklpemlqUkxtQy1IZjdXaWdjb0NtR0JIWU9CZ0xNUE81S3hobTRGblBYcmRHSks2ZHgweHJCZF9LSG5tcGNUZVdlV3pFQ2lGUll2d0w4MWFjd2lWZHBpZU5GSEdDWkxrUy16NUlnd052Tm9CQ3pUaQ?oc=5",
+                "link_resolved": "http://www.ogindonesia.com/2027/01/kementan-terbitkan-izin-penggelaran.html",
+                "published": "Thu, 31 Dec 2026 23:20:48 GMT",
+                "fetched_at": "2027-01-01T01:03:02.539267"
+            },
+            {
+                "title": "Izin Pipa Tuntas, Produksi Akasia Prima Bisa Digenjot Hingga 20.000 BOPD - Dunia Energi",
+                "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcHhPV1N4MnJIel9SZ1kxMGkxWnczcXI3S2lQQkR1UmpSTHlkUUo4d2pERlBDaGQwTm9wWmVmeWxzMVMzV1V5VFZ1bUROWVJxSDZZbFcwY1psdjg5MWU3aldpaERrMFlnbHFGZVZrVHdib0dUWEtjQUxsYXlkdVNPbkxuTzdHN1lsMnhoT19kTkZLdTE5azBoYjdoMlRvWDF3TkJz?oc=5",
+                "link_resolved": "https://www.dunia-energi.com/izin-pipa-tuntas-produksi-akasia-prima-bisa-digenjot-hingga-20-000-bopd/",
+                "published": "Thu, 31 Dec 2026 20:36:37 GMT",
+                "fetched_at": "2027-01-01T01:03:02.539280"
+            },
+            {
                 "title": "WASPADA PENIPUAN - pertanian.go.id",
                 "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yNXRwZXNqdjhBbFdLWFJ1T0ctei1PcHFaRFRRQTVCTW15YUNNZHJ3ZHNGNm4ydUZIaURVMHRTSjRjNndFekRnbGJqTnlYVEJjSWhuV3BQakJmakNQUDdiMzVfNG1RaG03cEt3MkZOc2V2U2lCdVRiMg?oc=5",
                 "link_resolved": "https://ditjenpkh.pertanian.go.id/pengumuman/-------waspada-penipuan-",
@@ -126,20 +140,6 @@
                 "link_resolved": "https://ditjenpkh.pertanian.go.id/berita/dari-kandang-ke-meja-makan-aba-farm-satukan-wisata-kuliner-dan-edukasi-peternakan",
                 "published": "Tue, 29 Dec 2026 19:24:31 GMT",
                 "fetched_at": "2026-12-29T19:27:34.759159"
-            },
-            {
-                "title": "Kementan Lepas Ekspor Perdana Produk Olahan Ayam Wonokoyo ke Timor-Leste - pertanian.go.id",
-                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUGMyQUpnb1RKdnlLNEFZVnJaanRLSl95QjlfMGo2T3hBXzNZbTdJcXBzUXdPOUo0T2RHQ0h0VHp3WjFITGdJcEx3djFSS1NmQ2lxX1JOZFJqU2UweF85OUNiMW9XY04wcV9sUTE1X3VzTWJxemxHZEhMeWNZTVZHdGU4aTRrLWFzS3NiWUZFUWlFVG5SelhkUXY1ZXo4UHltVVdGRmY2S0FIRWZsYzk3SmFR?oc=5",
-                "link_resolved": "https://ditjenpkh.pertanian.go.id/berita/kementan-lepas-ekspor-perdana-produk-olahan-ayam-wonokoyo-ke-timorleste",
-                "published": "Tue, 29 Dec 2026 19:24:31 GMT",
-                "fetched_at": "2026-12-29T19:27:34.759150"
-            },
-            {
-                "title": "Kementan dan Pemda Susun Rencana Aksi Pencegahan Penyakit Hewan 2027 - pertanian.go.id",
-                "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0hjaGtZeVlWQlBhMmlTRkl5ajJIM2x1bEh6cUtCUW1jbkRnTm1PcHByUWVZWFVfVlRwNWN2WlhSYldydE5xSGFwc2I0Y0hubDFwbzlGWDhjT0JyRXE5aHhLcDduU1JWRmZXLWZ4X25VcE9lT1lqMDg5YjIyTUVXUERzc2d6TTFqcE5qdUlBdWd0MmowaTlLUGljbkpkTi1tRlQ3bnQ1QUhwa3RpZlE?oc=5",
-                "link_resolved": "https://ditjenpkh.pertanian.go.id/berita/kementan-dan-pemda-susun-rencana-aksi-pencegahan-penyakit-hewan-2027",
-                "published": "Tue, 29 Dec 2026 19:14:29 GMT",
-                "fetched_at": "2026-12-29T19:27:34.759140"
             }
         ],
         "Kementerian Kehutanan": [
@@ -286,6 +286,13 @@
         ],
         "Kementerian Kelautan dan Perikanan": [
             {
+                "title": "Prabowo Perkuat Kampung Nelayan Merah Putih demi Kesejahteraan Masyarakat Pesisir - PT Suara Dewata Media",
+                "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbVZhZjhDNEVUWmFITUVKN3hzNzBWODFtZGpfUzBiM0s4Mjg0Y2Uyd2tscjNHNzRiSG9USXhsSUZkNlVOUXVCQnAxSmtpMmlqQnpWMzhaYVdlSHhlTEZ4b21Zc25iY215LUUyM3N2YlpzbEl1WWNpOWVSOVA0V3VJelhXZll5Yk1KbXNOZHNWV2NNbjY4YVdzWmNZemNoTzRsWU9lTGdDMzI1a1V4Ml9CRVRYcC1LajlpQXdEaC1fdllnNy0wV0xGYQ?oc=5",
+                "link_resolved": "https://www.suaradewata.com/berita/202405220263/prabowo-perkuat-kampung-nelayan-merah-putih-demi-kesejahteraan-masyarakat-pesisir",
+                "published": "Thu, 31 Dec 2026 22:01:57 GMT",
+                "fetched_at": "2027-01-01T01:03:03.610459"
+            },
+            {
                 "title": "KKP Lanjutkan 5 Program Prioritas Nasional pada 2027 dari KNMP hingga Swasembada Garam - Inilah.com",
                 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUJMQW1icmV3bWhJQm5KdzZmNXdVclRoWG40UTRmQnpJYkZXbUljZTJWek5LbUpCdl81by1UZ3lmV2hmajFQcm1UZnpTNDNVWkVHOGV4dlZ4eTZOZWFUaTdiMGdZNVlENDUxWTVMTzBWY2xwY1FiRjQtQWFHV2hXeTN2S3J0WGFjb0NyVnhpUk1fdFNuVjRVVWRZQnQ2WGZQ?oc=5",
                 "link_resolved": "https://www.inilah.com/kkp-lanjutkan-5-program-prioritas-nasional-dari-knmp-hingga-swasembada-garam",
@@ -417,13 +424,6 @@
                 "link_resolved": "https://aceh.antaranews.com/berita/416738/perahu-bantuan-kkp-untuk-nelayan-aceh-barat-terkelupas-begini-kata-dkp",
                 "published": "Mon, 28 Dec 2026 13:07:36 GMT",
                 "fetched_at": "2026-12-28T20:29:31.974491"
-            },
-            {
-                "title": "KKP Luncurkan Portal OSS-PT, Izin Usaha Perikanan Kini Cukup Satu Pintu - Inilah.com",
-                "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHN1ZThwcm5KNklfS0tKOE9PQnRvYmlGcXp3NU5jYjNkU3VFWkUxNW5URFV1UTRwUVBUdnBqMDR3VFB5VDN3b3pDeUhVSlVLTXpOV1pRNFNGSXJMX0tYUUpSdVcxOVRTVm9jb0lnZzZSY2lZYmhRM3pFNkliTHQxVl9BdEJwWnZFY1lSZFBzemFBY0xKMTU1cA?oc=5",
-                "link_resolved": "https://www.inilah.com/kkp-luncurkan-portal-oss-pt-izin-usaha-perikanan-kini-cukup-satu-pintu",
-                "published": "Mon, 28 Dec 2026 12:41:00 GMT",
-                "fetched_at": "2026-12-28T20:29:31.974499"
             }
         ],
         "Badan Karantina Indonesia": [
@@ -577,6 +577,13 @@
                 "fetched_at": "2026-12-31T11:47:29.990907"
             },
             {
+                "title": "Gubernur Khofifah Salurkan 290 Ton Jagung SPHP, Ringankan Beban Peternak Ayam Petelur Penuhi Kebutuhan Pakan - Pemerintah Provinsi Jawa Timur",
+                "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMUFYTTl3c0thVzBTWF8wa2FZOXRhaEVMODdJV3l2ODJ0LXRoOTlaSTRoY05BZDMyWGdLaktrb3BkY1A5Q1VYR3lkNWZ6MFJLTEtzLXJyU1F2REhyYzdMSFBUSmpuam9oRW1yanY0dnIzYXRCNUx2bzNSSGJLMFFyMTZrNE1oWUFVTjVKblJJRFpKZEtieERJWXJBX3NSamw1LV96bE9fX29TLXczTC12VHRubmVJNWFyaWpSUlFudGNvVkhFcTZBUS00Q3F1M1g1REhsU29kN2ttQkIzTm5F?oc=5",
+                "link_resolved": "https://biroadpim.jatimprov.go.id/post/gubernur-khofifah-salurkan-290-ton-jagung-sphp-ringankan-beban-peternak-ayam-petelur-penuhi-kebutuhan-pakan",
+                "published": "Thu, 31 Dec 2026 08:06:06 GMT",
+                "fetched_at": "2027-01-01T01:03:04.634517"
+            },
+            {
                 "title": "Bapanas Waspadai Lonjakan Harga Pangan, Cabai Nyaris Rp90.000 per Kg Jelang Imlek dan Ramadan 2027 - kabarbisnis.com",
                 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0NtbVdvaGtSaUVmYWJ4OXZEOFBwWkt6U21CanpIWERFZlZhaDhDTEtIZ3pKeC1pZ0wwcE9qdFVHaTRuanFXT2syQmNrSURESW1yc3RBZ0JObkZGdEVQVGFMS0d6aDhZSlU3R0dDNE1sTFBqb0RnbTBCWWFoQl92OFJyUXFCamF0ei1pdWhVSkhNcy1pM1VTYnU2NEozY0FXWWxJd2lIUnhNWlphQUVuQjZhVVBaQURMQk5OYVZ3M3ZqekN3NUlsR0tjeW1oLV96a2U1UzlR?oc=5",
                 "link_resolved": "https://www.kabarbisnis.com/read/28138638/bapanas-waspadai-lonjakan-harga-pangan-cabai-nyaris-rp90-000-per-kg-jelang-imlek-dan-ramadan-2027",
@@ -701,16 +708,16 @@
                 "link_resolved": "https://www.lensamedan.co.id/2026/12/pemprov-sumatra-utara-terima-mobil.html",
                 "published": "Mon, 28 Dec 2026 10:44:00 GMT",
                 "fetched_at": "2026-12-28T20:29:33.068480"
-            },
-            {
-                "title": "GPM 255 Kali di Maluku, Bapanas Perkuat Distribusi Pangan ke Pulau Terpencil - Koran Jakarta",
-                "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTM2LWRNWThST2VFOTVKa2ltMWZvTzhWWGY4b1NHQ2g4bkJWVnFQQXBONElOWXQxejlINFNhQ2ZJTGlxWVZIM2laTHFUdnlIb0lLZWsyWEdKM3pNbXkzTFBkbjZ0MjNNM3R6Sy1JSWwyQW10Wk16QkNweEZMTFhlRGtReUZxZjdRMzZNbkJXR2xEZTdxVU5FUGdMa0ZCUUpSUWJYdDFpeDZvUzFKRzN1LW1n0gG3AUFVX3lxTE5Mc0tfZGUtWFZEOENEMDNhYXktMUFmZnhwVFFCSDF6UTdIVFZlVWwxUjFvZFBEMWc2SF9tRm1GczZueDBWQ2JtTmtMdlQ0dVY4eFc3V1lvay10LUlsVnVZSnUxWkZRQ0o1STc5Z3RfMjczUzdSWkU4Nzgyam9obWZMdExjTmdfX3VuSFhzQlVNU0RKdjJnb0FrNDQ3MFpzdFpIS29ZMExGaVc2YXQ2eWhBV3lpV1RHZw?oc=5",
-                "link_resolved": "https://koran-jakarta.com/2026-12-28/gpm-255-kali-di-maluku-bapanas-perkuat-distribusi-pangan-ke-pulau-terpencil",
-                "published": "Mon, 28 Dec 2026 09:12:00 GMT",
-                "fetched_at": "2026-12-28T20:29:33.068491"
             }
         ],
         "Perum Bulog": [
+            {
+                "title": "Bulog Diminta Gandeng Ritel Modern untuk Pasok Beras Premium - BeritaSatu.com",
+                "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlJ2MlZsSTVKYUVZWG56NWhVRFdmZ1R4R1MtcWJpbEljMXRudlFPT2E4LUZ5blF3aXhzemc2NkxWN0VjYzZNbjZZdk5OUWRaa2ZXVXgyRENwSEplRGtpMWVCdzdiZGE5UmI5azNra2pvTTlkdlVRdUQ5MHVUMklzcGhGNlRaR0tPMTZ2QU5wdFBvaWV5eGRqQ1h3blM0VW55ckc3dnB3?oc=5",
+                "link_resolved": "https://www.beritasatu.com/ekonomi/3053016/bulog-diminta-gandeng-ritel-modern-untuk-pasok-beras-premium",
+                "published": "Thu, 31 Dec 2026 23:31:00 GMT",
+                "fetched_at": "2027-01-01T01:03:05.190547"
+            },
             {
                 "title": "ANGKATAN LAUT - TNI ANGKATAN LAUT",
                 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd2RYc0ZnRXVPNVhra3lWY1J3VzBnbEpuX25hdTJEV2RyaGdsTEk0WUIwa09vdGJHSDNHTHg3WHBxbkxEYUNMM0hpUWs1QnViQkJDQWR5VEt3d1NnUk9JLVhLUlFIRVlLOF8zMlAwUEpfOGgzUURsMXpaRHFlRGZWWl9jX0VQbjN3TlpQb3VRLXdQVkJvdUlycm8tV2doLXp4bTFGbThpTFRheXpoMUhQbUxB?oc=5",
@@ -843,13 +850,6 @@
                 "link_resolved": "https://www.kompas.tv/regional/710660/stok-beras-bulog-sumsel-tembus-66-138-ton-tantangannya-menjaga-harga-di-tingkat-warga",
                 "published": "Wed, 30 Dec 2026 13:30:00 GMT",
                 "fetched_at": "2026-12-30T16:43:15.156874"
-            },
-            {
-                "title": "Stok Beras Bulog Sumsel Tembus 66.138 Ton, Tantangannya Menjaga Harga di Tingkat Warga - Kompas.tv",
-                "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc2pNRHU5TE9pcDhiQmxvTmVBTk1FczFvQmVsMEEyVGdPVENQZldqcmJ0NHRMempCcVd6S29BRmZLeG1fNVI5bk8ydk5NV2k4T21TajN5YzFSRFdUU3prVmNtRmNiV004dTVoUkRKaUROdWcxZkVzYXo5b1dkdXBvQ2toYXhIQUhkXzM5akJzX1hxU3lVUmZaY1FIM2ZOcUVyZUVQUEZpckVjekZzaGdESlNMS0FPSTVaNWhsUy0tTlg?oc=5",
-                "link_resolved": "https://www.kompas.tv/regional/710660/stok-beras-bulog-sumsel-tembus-66-138-ton-tantangannya-menjaga-harga-di-tingkat-warga",
-                "published": "Wed, 30 Dec 2026 13:30:00 GMT",
-                "fetched_at": "2026-12-30T22:36:24.771906"
             }
         ]
     },
@@ -1636,6 +1636,13 @@
         ],
         "Dadang M Naser": [
             {
+                "title": "Cegah Longsor dan Banjir, Dadang M. Naser Tanam 1.000 Pohon di Bukit Cula - Golkarpedia",
+                "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkRhUHRBQjk1YWtiLURHeWFxYmFPUmF3X25IUDI3ZW0zd2F6SjI0cDRjd3Fldm1RRU5vSHNDS2g3N1ZjRlRfNTUtN1VlbS0xRXNGOF91TXphbUxoVWZZUTBzdWEtLXBxa0FrbEs4V1lqbUFueXVOMHp3d3lzaGEyQ2hSeWRzcDNDQ1loSndWeUtlVkVhOWJDTUNSakY?oc=5",
+                "link_resolved": "https://golkarpedia.com/cegah-longsor-dan-banjir-dadang-m-naser-tanam-1-000-pohon-di-bukit-cula/",
+                "published": "Wed, 30 Dec 2026 13:05:06 GMT",
+                "fetched_at": "2027-01-01T01:03:19.488958"
+            },
+            {
                 "title": "Dadang M Naser Dorong Penguatan BUMN dan Teknologi Pertanian untuk Wujudkan Kedaulatan Pangan - Fraksi Partai Golkar",
                 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVFpLLTNIckw0SnI2eTRqZEN4dTA2djNuNVM2YnZCa1ozd0RmS002bWFldEszVTdzNzhUMno4Ymp3enFRa0tETW1IRzl5cUlybTlkdVFGUkVpV2hmQW9KbUtuV3pMR3d2N2JvcW1UOGllbVg4NjYyU1pLQlY0Qm9sYXdLWkt2M1E1OVZLeHZ2SFl3allsQjYxbi1pZG5iNDRXdnZ0UTZ2U2JxV1hBQWJoZlRQa3J0X0xiZ1ZPZGNTbENhcnRxT3NR?oc=5",
                 "link_resolved": "https://fraksigolkar.com/read/2971/dadang-m-naser-dorong-penguatan-bumn-dan-teknologi-pertanian-untuk-wujudkan-kedaulatan-pangan",
@@ -1785,6 +1792,13 @@
                 "fetched_at": "2026-12-30T22:36:40.743813"
             },
             {
+                "title": "Titiek Soeharto Resmikan Jalan Usaha Tani di Margoluwih Sleman - tribrata tv",
+                "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU1dSSXczVHY3ZjFScUFwQmxoQk9fVzdrRmpodWxSRThVcFpyYjlzYWhYdVAtdm1iM2NCWFR4TGZ1WU9WWUkwdjQ1WmxzS2I2ZFJSX0VxLUx2RGNqRFpqemxlMERVaG1iT284cjhPUU91NU5QZUJCcU1Oal84N0JINTduRkI4dHFNYjZ6RXBwaTRuaGFYMWVkclpYZW5XOGU5c0owWDNQRXQ?oc=5",
+                "link_resolved": "https://tribrata.tv/30/12/nasional/191475/titiek-soeharto-resmikan-jalan-usaha-tani-di-margoluwih-sleman/",
+                "published": "Wed, 30 Dec 2026 09:56:21 GMT",
+                "fetched_at": "2027-01-01T01:03:21.467480"
+            },
+            {
                 "title": "Reses, Titiek Soeharto Serap Aspirasi Petani di Sidoarum Sleman tentang Kebutuhan Sarana-Prasarana - Yogya Pos",
                 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeTQ2M1VtNFlRYkJ6UTM2LWFiUkNoX1RFSEV2OUlMbWpHMi1SVE02akNoa1JmVDhjY25LUWRPeV8ydUhmYWJQb1FBTF8ta0h1NmlwaUNKV0I1aHl1SHkyWm5ZSUstekJnal9EeEdKVzI4SEM1a2wzX1JnM0ZuWkRMZjgzS1FFMHlPbDNqSjRQMHBoZno5aFRySHhnQVBjYjFKdkJBV3Y5TlFaUUN5WjBOSVdERlI4ekllamJVWkRIV1dPQVlvcFVfMVlCbGc?oc=5",
                 "link_resolved": "https://yogyapos.com/berita-reses-titiek-soeharto-serap-aspirasi-petani-di-sidoarum-sleman-tentang-kebutuhan-sarana-prasarana-117703",
@@ -1888,13 +1902,6 @@
                 "link_resolved": "https://www.cnbcindonesia.com/news/20261225095015-4-797155/titiek-soeharto-terbang-ke-wamena-pasca-kerusuhan-ini-agendanya",
                 "published": "Fri, 25 Dec 2026 05:10:15 GMT",
                 "fetched_at": "2026-12-25T09:43:25.962974"
-            },
-            {
-                "title": "Dinobatkan Jadi ‘Mama Wamena’, Titiek Soeharto Bawa 5 Ton Beras dan Janji Sampaikan Aspirasi ke Prabowo - Infokini.id",
-                "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYU9TTlFfZ0dQNFYwLTE1alV3QjNMVkhBR2JvMllJMWw5bWZtRkFKTTFOc3R5NDlIYndSako3Z3R4OVpGUVZ3WV9vcGlPRlVhQWVMT3FMOVRlSmpwZFNCTlQ0eGtzemVZYzZSSzQ2bmJYVHhZWkhXYkNXQjJGZTBnOUkzc1VWajJoS3hIRDVZN0hNWGdXMHJ3TTdLd1FzcTdLdV9heUFxRDdsSmdZRXdNaVlXTWNGc0w5YU9iWThsOG9iN3FEcHhocFBYSm4?oc=5",
-                "link_resolved": "https://infokini.id/2026/12/25/dinobatkan-jadi-mama-wamena-titiek-soeharto-bawa-5-ton-beras-dan-janji-sampaikan-aspirasi-ke-prabowo/",
-                "published": "Fri, 25 Dec 2026 03:53:53 GMT",
-                "fetched_at": "2026-12-25T16:57:38.765414"
             }
         ],
         "Darori Wonodipuro": [
@@ -3875,14 +3882,14 @@
         "source": "BAPANAS, nilai fallback statis",
         "source_url": "https://panelharga.badanpangan.go.id/",
         "confidence": "FALLBACK",
-        "fetched_at": "2026-12-31T19:18:12.385946"
+        "fetched_at": "2027-01-01T01:03:01.866763"
     },
     "stok_bulog": {
         "value": 1250000,
         "source": "Bulog, nilai fallback statis",
         "source_url": "https://www.bulog.co.id/",
         "confidence": "FALLBACK",
-        "fetched_at": "2026-12-31T19:18:12.385946"
+        "fetched_at": "2027-01-01T01:03:01.866763"
     },
     "macro_stats": {
         "ntp": {
@@ -3890,63 +3897,63 @@
             "source": "BPS, nilai fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         },
         "luas_panen_padi": {
             "value": "10.2 Juta Ha",
             "source": "BPS, fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         },
         "produksi_beras": {
             "value": "31.5 Juta Ton",
             "source": "BPS, fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         },
         "luas_panen_jagung": {
             "value": "4.1 Juta Ha",
             "source": "BPS, fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         },
         "produksi_jagung": {
             "value": "14.4 Juta Ton",
             "source": "BPS, fallback statis",
             "source_url": "https://www.bps.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         },
         "kampung_nelayan": {
             "value": "12 Lokasi Selesai",
             "source": "KKP, fallback statis",
             "source_url": "https://kkp.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         },
         "harga_pangan_avg": {
             "value": "Stabil (Inflasi 0.2%)",
             "source": "BAPANAS, fallback statis",
             "source_url": "https://badanpangan.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         },
         "bantuan_pangan": {
             "value": "85% Tersalurkan",
             "source": "BAPANAS, fallback statis",
             "source_url": "https://badanpangan.go.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         },
         "realisasi_sphp": {
             "value": "750.000 Ton",
             "source": "Bulog, fallback statis",
             "source_url": "https://www.bulog.co.id/",
             "confidence": "FALLBACK",
-            "fetched_at": "2026-12-31T19:18:12.385946"
+            "fetched_at": "2027-01-01T01:03:01.866763"
         }
     },
     "scrape_status": {
@@ -3955,5 +3962,5 @@
         "phase_3_macro": "ok",
         "errors": []
     },
-    "last_updated": "2026-12-31T19:18:12.385946"
+    "last_updated": "2027-01-01T01:03:01.866763"
 }
